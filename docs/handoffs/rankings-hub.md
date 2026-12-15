@@ -12,8 +12,7 @@ Dedicated `/rankings` or `/largest` hub with views by:
 - Planned vs unplanned
 
 ## Data
-- `rankings.json` (from build-rankings.mjs)
-- `hub.json`
+- `https://geocolour.b-cdn.net/poweroutage/outages-summary.json` and `outages-latest.json` (`rankings.json` and `hub.json` do not exist, 404)
 
 ## Features
 - Consistent sort controls
@@ -22,3 +21,6 @@ Dedicated `/rankings` or `/largest` hub with views by:
 - Status badges, customer counts, % affected
 
 Homepage keeps a teaser that links to the full hub.
+
+## Status
+`/rankings` is **live** (largest outages worldwide, by country, state/province and utility, planned/unplanned filter; CollectionPage schema). Review against this proposal rather than building it.

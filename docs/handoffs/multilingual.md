@@ -12,3 +12,6 @@
 - Coordinate with Translate bot
 
 Start after English page volume is solid.
+
+## Status
+English only (hub rule). hreflang en + x-default staged on `next` (hub PR #29). /pt, /es, /fr return 404.
